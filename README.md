@@ -53,6 +53,23 @@ python tools\check_cdn.py
   `launcher/install_icon.cmd` — отдельная строка CMD, назначает иконку ярлыку
   «Ozon Builder» (выполнять после `install.cmd`).
 
+## Инфографика для дополнительного фото Ozon
+
+Данные берутся с сайта производителя Rivalli (не выдумываются):
+
+- `infographic/rivalli_specs.py` — парсер страниц моделей (`requests` +
+  `BeautifulSoup`, при HTTP 500 fallback на Playwright Chromium). Извлекает
+  механизм, каркас, спальное место, матрас, нагрузку и преимущества:
+  `python infographic\rivalli_specs.py --all --out infographic\ozon_infographic_specs.json`
+- `infographic/ozon_infographic_specs.json` — характеристики Атлетико, Элвиса,
+  Майи и Колорадо с указанием `source` (URL страницы Rivalli).
+- `infographic/ozon_infographic.py` — рендер 900×1200 JPEG q93 в стиле
+  маркетинговой карточки (заголовок, круглые бейджи механизма и матраса,
+  спальное место, пилюли каркаса/преимущества, блок фактов). Дополнительное
+  фото, не главное:
+  `python infographic\ozon_infographic.py --specs infographic\ozon_infographic_specs.json --model atletiko --photo "photos\<offer_id>\01-fabric-akcii.jpg" --out "photos\<offer_id>\09-infografika.jpg"`
+  Для конкретного типоразмера (у Колорадо их несколько) добавить `--sleep "159 x 207 см"`.
+
 ## Порядок фото в галерее
 
 Порядок загрузки = порядок по имени файла (числовой префикс): `01` — главное
