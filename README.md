@@ -48,6 +48,10 @@ python tools\check_cdn.py
   проекта и создаёт ярлык **«Ozon Builder»** на рабочем столе (через
   `pythonw.exe`, без чёрного окна консоли). Содержимое файла можно вставить
   в CMD целиком одной строкой.
+- `launcher/ozon_builder.ico` — иконка дивана (48×48 и 32×32, PNG внутри ICO);
+  `ozon_builder_icon_256.png` — её исходник 256×256 с прозрачным фоном.
+  `launcher/install_icon.cmd` — отдельная строка CMD, назначает иконку ярлыку
+  «Ozon Builder» (выполнять после `install.cmd`).
 
 ## Порядок фото в галерее
 

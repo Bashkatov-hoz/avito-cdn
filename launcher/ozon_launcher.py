@@ -20,6 +20,9 @@ root.geometry("420x270")
 root.resizable(False, False)
 root.configure(bg="#1b1f27")
 root.eval("tk::PlaceWindow . center")
+ICO = os.path.join(HERE, "ozon_builder.ico")
+if os.path.isfile(ICO):
+    root.iconbitmap(ICO)
 
 status = tk.StringVar(value="Готово к запуску")
 
