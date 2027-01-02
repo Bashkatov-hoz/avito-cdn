@@ -69,6 +69,9 @@ python tools\check_cdn.py
   фото, не главное:
   `python infographic\ozon_infographic.py --specs infographic\ozon_infographic_specs.json --model atletiko --photo "photos\<offer_id>\01-fabric-akcii.jpg" --out "photos\<offer_id>\09-infografika.jpg"`
   Для конкретного типоразмера (у Колорадо их несколько) добавить `--sleep "159 x 207 см"`.
+  Фон: `--bg studio` (светлый студийный) или `--bg interior` (диван вырезается из
+  студийного фото и ставится на интерьерный фон — ближе к эталону). Примеры:
+  `infographic/sample-atletiko.jpg` и `infographic/sample-atletiko-interior.jpg`.
 
 ## Порядок фото в галерее
 
