@@ -1,0 +1,12 @@
+# Выгрузки Авито/Ozon (цены, описания) — не в публичный CDN
+*.xlsx
+*.xls
+
+# Системный мусор
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Python
+__pycache__/
+*.pyc

@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>avito-cdn — фото товаров</title>
+<style>
+  body { font-family: system-ui, sans-serif; margin: 2rem auto; max-width: 1100px; padding: 0 1rem; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 1rem; }
+  .card { border: 1px solid #ddd; border-radius: 8px; padding: .75rem; }
+  .card img { width: 100%; border-radius: 4px; }
+  code { font-size: .85em; word-break: break-all; }
+  .muted { color: #666; font-size: .9em; }
+</style>
+</head>
+<body>
+<h1>avito-cdn — фото товаров</h1>
+<p class="muted">CDN для Авито и Ozon. Список строится из <code>manifest.json</code>, обновляется автоматически.</p>
+<p id="status" class="muted">Загрузка…</p>
+<div class="grid" id="grid"></div>
+<script>
+fetch("manifest.json").then(r => r.json()).then(m => {
+  document.getElementById("status").textContent =
+    `Товаров: ${m.totals.offers}, файлов: ${m.totals.files}`;
+  const grid = document.getElementById("grid");
+  for (const [offer, info] of Object.entries(m.offers)) {
+    const first = info.files[0];
+    const div = document.createElement("div");
+    div.className = "card";
+    div.innerHTML = `<img loading="lazy" src="${first.url}" alt="${offer}">
+      <p><code>${offer}</code></p>
+      <p class="muted">${info.count} фото · первое: <code>${first.name}</code></p>`;
+    grid.appendChild(div);
+  }
+}).catch(e => {
+  document.getElementById("status").textContent = "Не удалось загрузить manifest.json: " + e;
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,2632 @@
+{
+ "base_url": "https://bashkatov-hoz.github.io/avito-cdn",
+ "photo_dir": "photos",
+ "offers": {
+  "atletiko-biv-elvas-plum-k-53d2ec": {
+   "count": 7,
+   "files": [
+    {
+     "name": "01-fabric-akcii.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/atletiko-biv-elvas-plum-k-53d2ec/01-fabric-akcii.jpg",
+     "bytes": 76266,
+     "sha256": "87151225b89f057129eb8e93f75dad0b688ca191e3311d893a8da022c5affe97",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "02-model-01.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/atletiko-biv-elvas-plum-k-53d2ec/02-model-01.jpg",
+     "bytes": 38188,
+     "sha256": "55181f01bc20bc93a5690ed69e616c5b67f1f3fdd5a4487993a8980f647da488",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "03-model-02.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/atletiko-biv-elvas-plum-k-53d2ec/03-model-02.jpg",
+     "bytes": 36791,
+     "sha256": "ab87fa8fdc2510fe1c226d1487355735040468fc6b459f8d56c4c057ecb1ce73",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "04-model-03.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/atletiko-biv-elvas-plum-k-53d2ec/04-model-03.jpg",
+     "bytes": 37391,
+     "sha256": "5f225d653a92474c31e06b715fbeb6e69a8a3aae3e28175ad8119872d6ddaffe",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "05-model-04.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/atletiko-biv-elvas-plum-k-53d2ec/05-model-04.jpg",
+     "bytes": 47144,
+     "sha256": "a98969449e6060c12b4fde03ca0850387c61a6bc5fbefaefeb7b0f35a49638bc",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "06-model-05.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/atletiko-biv-elvas-plum-k-53d2ec/06-model-05.jpg",
+     "bytes": 48823,
+     "sha256": "a34597f72b0cc238e6c5fc142fdb63d0b826054c88abf35752a93f5490a40d0b",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "07-model-06.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/atletiko-biv-elvas-plum-k-53d2ec/07-model-06.jpg",
+     "bytes": 46304,
+     "sha256": "0f9b3a752e8a42d8a7b38c21514eb4e2da42d1919ef0c6eceaf5194128deb6ab",
+     "width": 900,
+     "height": 1200
+    }
+   ]
+  },
+  "elvis-biv-dazzle-mint-0c2031": {
+   "count": 12,
+   "files": [
+    {
+     "name": "01_fabric_akcii.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-biv-dazzle-mint-0c2031/01_fabric_akcii.jpg",
+     "bytes": 60089,
+     "sha256": "5dcc9b7f5a76963a6f5b9ee5866f6383ef3d9d51c354808bf928ccbcb5a9370e",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "02_model_01.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-biv-dazzle-mint-0c2031/02_model_01.jpg",
+     "bytes": 42040,
+     "sha256": "f2ac216b9e0272ed9ad74d7fca005bdf8783391f3c2bd25cb620c8df7fa0156d",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "03_model_02.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-biv-dazzle-mint-0c2031/03_model_02.jpg",
+     "bytes": 38763,
+     "sha256": "14797fce80e800f0dd4a51d9051eb2a716d64e22a7ece9750955e67188a7adaf",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "04_model_03.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-biv-dazzle-mint-0c2031/04_model_03.jpg",
+     "bytes": 22417,
+     "sha256": "9cd9aab15d5a6ec0d1cb57c3ad8ee1538c31db6a22af5a02f0d09daf1b85b29a",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "05_model_04.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-biv-dazzle-mint-0c2031/05_model_04.jpg",
+     "bytes": 33849,
+     "sha256": "19ac8069e84090be7d9b3d3f3d1e8cde73c01d810025232215e727e4fd1d96c7",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "06_model_05.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-biv-dazzle-mint-0c2031/06_model_05.jpg",
+     "bytes": 39242,
+     "sha256": "467a4ec30aa10a1fcdaaad7b32491d954543656fe48dfd48f2d0dc4149760469",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "07_model_06.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-biv-dazzle-mint-0c2031/07_model_06.jpg",
+     "bytes": 36978,
+     "sha256": "070a1535239c055da3eb705b9c9f0ac710de8eb36c12399db0095648b8c5ee55",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "08_model_07.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-biv-dazzle-mint-0c2031/08_model_07.jpg",
+     "bytes": 46704,
+     "sha256": "96826233a715907a1a4600063c80443c729bc02de84b11d963a4bef8234e214c",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "09_model_08.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-biv-dazzle-mint-0c2031/09_model_08.jpg",
+     "bytes": 43740,
+     "sha256": "6f5d090a78c94b8f62297f2567abef4600ede1a7c9cbf7f74be70aec17edc8a4",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "10_model_09.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-biv-dazzle-mint-0c2031/10_model_09.jpg",
+     "bytes": 27436,
+     "sha256": "bd21e8219a3ae55d6eb2f389e07ef37ce0998a7f8a0589dcc2a86c3dd7ab28fa",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "11_model_10.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-biv-dazzle-mint-0c2031/11_model_10.jpg",
+     "bytes": 41320,
+     "sha256": "4d8da323d69fe6af62c70e30fc95ebf7b666a1434eb8ef665091e1f3863781a7",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "12_model_11.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-biv-dazzle-mint-0c2031/12_model_11.jpg",
+     "bytes": 45042,
+     "sha256": "e294f55a9790e3764cee3c53566d11cbbb35585122bc1e210891359dfa03fae6",
+     "width": 900,
+     "height": 1200
+    }
+   ]
+  },
+  "elvis-biv-dazzle-steel-eda18f": {
+   "count": 12,
+   "files": [
+    {
+     "name": "01_fabric_akcii.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-biv-dazzle-steel-eda18f/01_fabric_akcii.jpg",
+     "bytes": 68058,
+     "sha256": "1ca6c8342c7a30a48e7ef55d02aa9343b2e607d1cf725d8b9f4ea4d2127a199f",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "02_model_01.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-biv-dazzle-steel-eda18f/02_model_01.jpg",
+     "bytes": 42040,
+     "sha256": "f2ac216b9e0272ed9ad74d7fca005bdf8783391f3c2bd25cb620c8df7fa0156d",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "03_model_02.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-biv-dazzle-steel-eda18f/03_model_02.jpg",
+     "bytes": 38763,
+     "sha256": "14797fce80e800f0dd4a51d9051eb2a716d64e22a7ece9750955e67188a7adaf",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "04_model_03.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-biv-dazzle-steel-eda18f/04_model_03.jpg",
+     "bytes": 22417,
+     "sha256": "9cd9aab15d5a6ec0d1cb57c3ad8ee1538c31db6a22af5a02f0d09daf1b85b29a",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "05_model_04.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-biv-dazzle-steel-eda18f/05_model_04.jpg",
+     "bytes": 33849,
+     "sha256": "19ac8069e84090be7d9b3d3f3d1e8cde73c01d810025232215e727e4fd1d96c7",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "06_model_05.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-biv-dazzle-steel-eda18f/06_model_05.jpg",
+     "bytes": 39242,
+     "sha256": "467a4ec30aa10a1fcdaaad7b32491d954543656fe48dfd48f2d0dc4149760469",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "07_model_06.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-biv-dazzle-steel-eda18f/07_model_06.jpg",
+     "bytes": 36978,
+     "sha256": "070a1535239c055da3eb705b9c9f0ac710de8eb36c12399db0095648b8c5ee55",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "08_model_07.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-biv-dazzle-steel-eda18f/08_model_07.jpg",
+     "bytes": 46704,
+     "sha256": "96826233a715907a1a4600063c80443c729bc02de84b11d963a4bef8234e214c",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "09_model_08.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-biv-dazzle-steel-eda18f/09_model_08.jpg",
+     "bytes": 43740,
+     "sha256": "6f5d090a78c94b8f62297f2567abef4600ede1a7c9cbf7f74be70aec17edc8a4",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "10_model_09.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-biv-dazzle-steel-eda18f/10_model_09.jpg",
+     "bytes": 27436,
+     "sha256": "bd21e8219a3ae55d6eb2f389e07ef37ce0998a7f8a0589dcc2a86c3dd7ab28fa",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "11_model_10.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-biv-dazzle-steel-eda18f/11_model_10.jpg",
+     "bytes": 41320,
+     "sha256": "4d8da323d69fe6af62c70e30fc95ebf7b666a1434eb8ef665091e1f3863781a7",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "12_model_11.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-biv-dazzle-steel-eda18f/12_model_11.jpg",
+     "bytes": 45042,
+     "sha256": "e294f55a9790e3764cee3c53566d11cbbb35585122bc1e210891359dfa03fae6",
+     "width": 900,
+     "height": 1200
+    }
+   ]
+  },
+  "elvis-lts-fabia-ivory-41b3e7": {
+   "count": 12,
+   "files": [
+    {
+     "name": "01_fabric_akcii.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-lts-fabia-ivory-41b3e7/01_fabric_akcii.jpg",
+     "bytes": 58140,
+     "sha256": "1913375616fa541bd1f03cc300278049f7a6441fb2538169f1584c5f94b057b9",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "02_model_01.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-lts-fabia-ivory-41b3e7/02_model_01.jpg",
+     "bytes": 42040,
+     "sha256": "f2ac216b9e0272ed9ad74d7fca005bdf8783391f3c2bd25cb620c8df7fa0156d",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "03_model_02.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-lts-fabia-ivory-41b3e7/03_model_02.jpg",
+     "bytes": 38763,
+     "sha256": "14797fce80e800f0dd4a51d9051eb2a716d64e22a7ece9750955e67188a7adaf",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "04_model_03.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-lts-fabia-ivory-41b3e7/04_model_03.jpg",
+     "bytes": 22417,
+     "sha256": "9cd9aab15d5a6ec0d1cb57c3ad8ee1538c31db6a22af5a02f0d09daf1b85b29a",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "05_model_04.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-lts-fabia-ivory-41b3e7/05_model_04.jpg",
+     "bytes": 33849,
+     "sha256": "19ac8069e84090be7d9b3d3f3d1e8cde73c01d810025232215e727e4fd1d96c7",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "06_model_05.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-lts-fabia-ivory-41b3e7/06_model_05.jpg",
+     "bytes": 39242,
+     "sha256": "467a4ec30aa10a1fcdaaad7b32491d954543656fe48dfd48f2d0dc4149760469",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "07_model_06.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-lts-fabia-ivory-41b3e7/07_model_06.jpg",
+     "bytes": 36978,
+     "sha256": "070a1535239c055da3eb705b9c9f0ac710de8eb36c12399db0095648b8c5ee55",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "08_model_07.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-lts-fabia-ivory-41b3e7/08_model_07.jpg",
+     "bytes": 46704,
+     "sha256": "96826233a715907a1a4600063c80443c729bc02de84b11d963a4bef8234e214c",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "09_model_08.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-lts-fabia-ivory-41b3e7/09_model_08.jpg",
+     "bytes": 43740,
+     "sha256": "6f5d090a78c94b8f62297f2567abef4600ede1a7c9cbf7f74be70aec17edc8a4",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "10_model_09.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-lts-fabia-ivory-41b3e7/10_model_09.jpg",
+     "bytes": 27436,
+     "sha256": "bd21e8219a3ae55d6eb2f389e07ef37ce0998a7f8a0589dcc2a86c3dd7ab28fa",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "11_model_10.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-lts-fabia-ivory-41b3e7/11_model_10.jpg",
+     "bytes": 41320,
+     "sha256": "4d8da323d69fe6af62c70e30fc95ebf7b666a1434eb8ef665091e1f3863781a7",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "12_model_11.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-lts-fabia-ivory-41b3e7/12_model_11.jpg",
+     "bytes": 45042,
+     "sha256": "e294f55a9790e3764cee3c53566d11cbbb35585122bc1e210891359dfa03fae6",
+     "width": 900,
+     "height": 1200
+    }
+   ]
+  },
+  "elvis-lts-fabia-mist-c40531": {
+   "count": 12,
+   "files": [
+    {
+     "name": "01_fabric_akcii.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-lts-fabia-mist-c40531/01_fabric_akcii.jpg",
+     "bytes": 58551,
+     "sha256": "8b2bd23ff1a8603643eb56aaa849c73c7797674447cd4d8869c2ac735335ef6a",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "02_model_01.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-lts-fabia-mist-c40531/02_model_01.jpg",
+     "bytes": 42040,
+     "sha256": "f2ac216b9e0272ed9ad74d7fca005bdf8783391f3c2bd25cb620c8df7fa0156d",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "03_model_02.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-lts-fabia-mist-c40531/03_model_02.jpg",
+     "bytes": 38763,
+     "sha256": "14797fce80e800f0dd4a51d9051eb2a716d64e22a7ece9750955e67188a7adaf",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "04_model_03.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-lts-fabia-mist-c40531/04_model_03.jpg",
+     "bytes": 22417,
+     "sha256": "9cd9aab15d5a6ec0d1cb57c3ad8ee1538c31db6a22af5a02f0d09daf1b85b29a",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "05_model_04.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-lts-fabia-mist-c40531/05_model_04.jpg",
+     "bytes": 33849,
+     "sha256": "19ac8069e84090be7d9b3d3f3d1e8cde73c01d810025232215e727e4fd1d96c7",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "06_model_05.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-lts-fabia-mist-c40531/06_model_05.jpg",
+     "bytes": 39242,
+     "sha256": "467a4ec30aa10a1fcdaaad7b32491d954543656fe48dfd48f2d0dc4149760469",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "07_model_06.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-lts-fabia-mist-c40531/07_model_06.jpg",
+     "bytes": 36978,
+     "sha256": "070a1535239c055da3eb705b9c9f0ac710de8eb36c12399db0095648b8c5ee55",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "08_model_07.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-lts-fabia-mist-c40531/08_model_07.jpg",
+     "bytes": 46704,
+     "sha256": "96826233a715907a1a4600063c80443c729bc02de84b11d963a4bef8234e214c",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "09_model_08.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-lts-fabia-mist-c40531/09_model_08.jpg",
+     "bytes": 43740,
+     "sha256": "6f5d090a78c94b8f62297f2567abef4600ede1a7c9cbf7f74be70aec17edc8a4",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "10_model_09.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-lts-fabia-mist-c40531/10_model_09.jpg",
+     "bytes": 27436,
+     "sha256": "bd21e8219a3ae55d6eb2f389e07ef37ce0998a7f8a0589dcc2a86c3dd7ab28fa",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "11_model_10.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-lts-fabia-mist-c40531/11_model_10.jpg",
+     "bytes": 41320,
+     "sha256": "4d8da323d69fe6af62c70e30fc95ebf7b666a1434eb8ef665091e1f3863781a7",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "12_model_11.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-lts-fabia-mist-c40531/12_model_11.jpg",
+     "bytes": 45042,
+     "sha256": "e294f55a9790e3764cee3c53566d11cbbb35585122bc1e210891359dfa03fae6",
+     "width": 900,
+     "height": 1200
+    }
+   ]
+  },
+  "elvis-lts-fabia-stone-c0a588": {
+   "count": 12,
+   "files": [
+    {
+     "name": "01_fabric_akcii.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-lts-fabia-stone-c0a588/01_fabric_akcii.jpg",
+     "bytes": 51169,
+     "sha256": "4fe65cf046857623b482ccdc9b7711e313882df8916776c198384a1a4296bda7",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "02_model_01.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-lts-fabia-stone-c0a588/02_model_01.jpg",
+     "bytes": 42040,
+     "sha256": "f2ac216b9e0272ed9ad74d7fca005bdf8783391f3c2bd25cb620c8df7fa0156d",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "03_model_02.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-lts-fabia-stone-c0a588/03_model_02.jpg",
+     "bytes": 38763,
+     "sha256": "14797fce80e800f0dd4a51d9051eb2a716d64e22a7ece9750955e67188a7adaf",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "04_model_03.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-lts-fabia-stone-c0a588/04_model_03.jpg",
+     "bytes": 22417,
+     "sha256": "9cd9aab15d5a6ec0d1cb57c3ad8ee1538c31db6a22af5a02f0d09daf1b85b29a",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "05_model_04.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-lts-fabia-stone-c0a588/05_model_04.jpg",
+     "bytes": 33849,
+     "sha256": "19ac8069e84090be7d9b3d3f3d1e8cde73c01d810025232215e727e4fd1d96c7",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "06_model_05.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-lts-fabia-stone-c0a588/06_model_05.jpg",
+     "bytes": 39242,
+     "sha256": "467a4ec30aa10a1fcdaaad7b32491d954543656fe48dfd48f2d0dc4149760469",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "07_model_06.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-lts-fabia-stone-c0a588/07_model_06.jpg",
+     "bytes": 36978,
+     "sha256": "070a1535239c055da3eb705b9c9f0ac710de8eb36c12399db0095648b8c5ee55",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "08_model_07.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-lts-fabia-stone-c0a588/08_model_07.jpg",
+     "bytes": 46704,
+     "sha256": "96826233a715907a1a4600063c80443c729bc02de84b11d963a4bef8234e214c",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "09_model_08.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-lts-fabia-stone-c0a588/09_model_08.jpg",
+     "bytes": 43740,
+     "sha256": "6f5d090a78c94b8f62297f2567abef4600ede1a7c9cbf7f74be70aec17edc8a4",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "10_model_09.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-lts-fabia-stone-c0a588/10_model_09.jpg",
+     "bytes": 27436,
+     "sha256": "bd21e8219a3ae55d6eb2f389e07ef37ce0998a7f8a0589dcc2a86c3dd7ab28fa",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "11_model_10.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-lts-fabia-stone-c0a588/11_model_10.jpg",
+     "bytes": 41320,
+     "sha256": "4d8da323d69fe6af62c70e30fc95ebf7b666a1434eb8ef665091e1f3863781a7",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "12_model_11.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-lts-fabia-stone-c0a588/12_model_11.jpg",
+     "bytes": 45042,
+     "sha256": "e294f55a9790e3764cee3c53566d11cbbb35585122bc1e210891359dfa03fae6",
+     "width": 900,
+     "height": 1200
+    }
+   ]
+  },
+  "elvis-lts-fresh-ochra-50afb4": {
+   "count": 12,
+   "files": [
+    {
+     "name": "01_fabric_akcii.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-lts-fresh-ochra-50afb4/01_fabric_akcii.jpg",
+     "bytes": 63489,
+     "sha256": "dd5fd2ea34794fadb3bb1dd2826c8ccde1277dc05d6b5e6b2bb243209df031df",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "02_model_01.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-lts-fresh-ochra-50afb4/02_model_01.jpg",
+     "bytes": 42040,
+     "sha256": "f2ac216b9e0272ed9ad74d7fca005bdf8783391f3c2bd25cb620c8df7fa0156d",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "03_model_02.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-lts-fresh-ochra-50afb4/03_model_02.jpg",
+     "bytes": 38763,
+     "sha256": "14797fce80e800f0dd4a51d9051eb2a716d64e22a7ece9750955e67188a7adaf",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "04_model_03.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-lts-fresh-ochra-50afb4/04_model_03.jpg",
+     "bytes": 22417,
+     "sha256": "9cd9aab15d5a6ec0d1cb57c3ad8ee1538c31db6a22af5a02f0d09daf1b85b29a",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "05_model_04.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-lts-fresh-ochra-50afb4/05_model_04.jpg",
+     "bytes": 33849,
+     "sha256": "19ac8069e84090be7d9b3d3f3d1e8cde73c01d810025232215e727e4fd1d96c7",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "06_model_05.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-lts-fresh-ochra-50afb4/06_model_05.jpg",
+     "bytes": 39242,
+     "sha256": "467a4ec30aa10a1fcdaaad7b32491d954543656fe48dfd48f2d0dc4149760469",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "07_model_06.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-lts-fresh-ochra-50afb4/07_model_06.jpg",
+     "bytes": 36978,
+     "sha256": "070a1535239c055da3eb705b9c9f0ac710de8eb36c12399db0095648b8c5ee55",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "08_model_07.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-lts-fresh-ochra-50afb4/08_model_07.jpg",
+     "bytes": 46704,
+     "sha256": "96826233a715907a1a4600063c80443c729bc02de84b11d963a4bef8234e214c",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "09_model_08.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-lts-fresh-ochra-50afb4/09_model_08.jpg",
+     "bytes": 43740,
+     "sha256": "6f5d090a78c94b8f62297f2567abef4600ede1a7c9cbf7f74be70aec17edc8a4",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "10_model_09.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-lts-fresh-ochra-50afb4/10_model_09.jpg",
+     "bytes": 27436,
+     "sha256": "bd21e8219a3ae55d6eb2f389e07ef37ce0998a7f8a0589dcc2a86c3dd7ab28fa",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "11_model_10.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-lts-fresh-ochra-50afb4/11_model_10.jpg",
+     "bytes": 41320,
+     "sha256": "4d8da323d69fe6af62c70e30fc95ebf7b666a1434eb8ef665091e1f3863781a7",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "12_model_11.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-lts-fresh-ochra-50afb4/12_model_11.jpg",
+     "bytes": 45042,
+     "sha256": "e294f55a9790e3764cee3c53566d11cbbb35585122bc1e210891359dfa03fae6",
+     "width": 900,
+     "height": 1200
+    }
+   ]
+  },
+  "elvis-lts-fresh-silver-50c3da": {
+   "count": 12,
+   "files": [
+    {
+     "name": "01_fabric_akcii.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-lts-fresh-silver-50c3da/01_fabric_akcii.jpg",
+     "bytes": 62767,
+     "sha256": "b74e6a79f5b1d4ee3378dcc719677400699df67d2f0bb6d48f3176c43babfdc4",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "02_model_01.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-lts-fresh-silver-50c3da/02_model_01.jpg",
+     "bytes": 42040,
+     "sha256": "f2ac216b9e0272ed9ad74d7fca005bdf8783391f3c2bd25cb620c8df7fa0156d",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "03_model_02.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-lts-fresh-silver-50c3da/03_model_02.jpg",
+     "bytes": 38763,
+     "sha256": "14797fce80e800f0dd4a51d9051eb2a716d64e22a7ece9750955e67188a7adaf",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "04_model_03.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-lts-fresh-silver-50c3da/04_model_03.jpg",
+     "bytes": 22417,
+     "sha256": "9cd9aab15d5a6ec0d1cb57c3ad8ee1538c31db6a22af5a02f0d09daf1b85b29a",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "05_model_04.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-lts-fresh-silver-50c3da/05_model_04.jpg",
+     "bytes": 33849,
+     "sha256": "19ac8069e84090be7d9b3d3f3d1e8cde73c01d810025232215e727e4fd1d96c7",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "06_model_05.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-lts-fresh-silver-50c3da/06_model_05.jpg",
+     "bytes": 39242,
+     "sha256": "467a4ec30aa10a1fcdaaad7b32491d954543656fe48dfd48f2d0dc4149760469",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "07_model_06.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-lts-fresh-silver-50c3da/07_model_06.jpg",
+     "bytes": 36978,
+     "sha256": "070a1535239c055da3eb705b9c9f0ac710de8eb36c12399db0095648b8c5ee55",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "08_model_07.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-lts-fresh-silver-50c3da/08_model_07.jpg",
+     "bytes": 46704,
+     "sha256": "96826233a715907a1a4600063c80443c729bc02de84b11d963a4bef8234e214c",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "09_model_08.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-lts-fresh-silver-50c3da/09_model_08.jpg",
+     "bytes": 43740,
+     "sha256": "6f5d090a78c94b8f62297f2567abef4600ede1a7c9cbf7f74be70aec17edc8a4",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "10_model_09.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-lts-fresh-silver-50c3da/10_model_09.jpg",
+     "bytes": 27436,
+     "sha256": "bd21e8219a3ae55d6eb2f389e07ef37ce0998a7f8a0589dcc2a86c3dd7ab28fa",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "11_model_10.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-lts-fresh-silver-50c3da/11_model_10.jpg",
+     "bytes": 41320,
+     "sha256": "4d8da323d69fe6af62c70e30fc95ebf7b666a1434eb8ef665091e1f3863781a7",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "12_model_11.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-lts-fresh-silver-50c3da/12_model_11.jpg",
+     "bytes": 45042,
+     "sha256": "e294f55a9790e3764cee3c53566d11cbbb35585122bc1e210891359dfa03fae6",
+     "width": 900,
+     "height": 1200
+    }
+   ]
+  },
+  "elvis-tl-angora-grey-337e47": {
+   "count": 12,
+   "files": [
+    {
+     "name": "01_fabric_akcii.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-tl-angora-grey-337e47/01_fabric_akcii.jpg",
+     "bytes": 49292,
+     "sha256": "659b596c10e577745853f151f5aee2fa391ae6534814b44eac758274b3328176",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "02_model_01.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-tl-angora-grey-337e47/02_model_01.jpg",
+     "bytes": 42040,
+     "sha256": "f2ac216b9e0272ed9ad74d7fca005bdf8783391f3c2bd25cb620c8df7fa0156d",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "03_model_02.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-tl-angora-grey-337e47/03_model_02.jpg",
+     "bytes": 38763,
+     "sha256": "14797fce80e800f0dd4a51d9051eb2a716d64e22a7ece9750955e67188a7adaf",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "04_model_03.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-tl-angora-grey-337e47/04_model_03.jpg",
+     "bytes": 22417,
+     "sha256": "9cd9aab15d5a6ec0d1cb57c3ad8ee1538c31db6a22af5a02f0d09daf1b85b29a",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "05_model_04.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-tl-angora-grey-337e47/05_model_04.jpg",
+     "bytes": 33849,
+     "sha256": "19ac8069e84090be7d9b3d3f3d1e8cde73c01d810025232215e727e4fd1d96c7",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "06_model_05.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-tl-angora-grey-337e47/06_model_05.jpg",
+     "bytes": 39242,
+     "sha256": "467a4ec30aa10a1fcdaaad7b32491d954543656fe48dfd48f2d0dc4149760469",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "07_model_06.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-tl-angora-grey-337e47/07_model_06.jpg",
+     "bytes": 36978,
+     "sha256": "070a1535239c055da3eb705b9c9f0ac710de8eb36c12399db0095648b8c5ee55",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "08_model_07.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-tl-angora-grey-337e47/08_model_07.jpg",
+     "bytes": 46704,
+     "sha256": "96826233a715907a1a4600063c80443c729bc02de84b11d963a4bef8234e214c",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "09_model_08.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-tl-angora-grey-337e47/09_model_08.jpg",
+     "bytes": 43740,
+     "sha256": "6f5d090a78c94b8f62297f2567abef4600ede1a7c9cbf7f74be70aec17edc8a4",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "10_model_09.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-tl-angora-grey-337e47/10_model_09.jpg",
+     "bytes": 27436,
+     "sha256": "bd21e8219a3ae55d6eb2f389e07ef37ce0998a7f8a0589dcc2a86c3dd7ab28fa",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "11_model_10.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-tl-angora-grey-337e47/11_model_10.jpg",
+     "bytes": 41320,
+     "sha256": "4d8da323d69fe6af62c70e30fc95ebf7b666a1434eb8ef665091e1f3863781a7",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "12_model_11.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-tl-angora-grey-337e47/12_model_11.jpg",
+     "bytes": 45042,
+     "sha256": "e294f55a9790e3764cee3c53566d11cbbb35585122bc1e210891359dfa03fae6",
+     "width": 900,
+     "height": 1200
+    }
+   ]
+  },
+  "elvis-tl-elle-blonde-67c665": {
+   "count": 12,
+   "files": [
+    {
+     "name": "01_fabric_akcii.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-tl-elle-blonde-67c665/01_fabric_akcii.jpg",
+     "bytes": 49111,
+     "sha256": "fb3091d2a6a7517d6cab5e4c96c643864f3d12d2d718e881f9bf1e000a70100e",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "02_model_01.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-tl-elle-blonde-67c665/02_model_01.jpg",
+     "bytes": 42040,
+     "sha256": "f2ac216b9e0272ed9ad74d7fca005bdf8783391f3c2bd25cb620c8df7fa0156d",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "03_model_02.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-tl-elle-blonde-67c665/03_model_02.jpg",
+     "bytes": 38763,
+     "sha256": "14797fce80e800f0dd4a51d9051eb2a716d64e22a7ece9750955e67188a7adaf",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "04_model_03.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-tl-elle-blonde-67c665/04_model_03.jpg",
+     "bytes": 22417,
+     "sha256": "9cd9aab15d5a6ec0d1cb57c3ad8ee1538c31db6a22af5a02f0d09daf1b85b29a",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "05_model_04.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-tl-elle-blonde-67c665/05_model_04.jpg",
+     "bytes": 33849,
+     "sha256": "19ac8069e84090be7d9b3d3f3d1e8cde73c01d810025232215e727e4fd1d96c7",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "06_model_05.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-tl-elle-blonde-67c665/06_model_05.jpg",
+     "bytes": 39242,
+     "sha256": "467a4ec30aa10a1fcdaaad7b32491d954543656fe48dfd48f2d0dc4149760469",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "07_model_06.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-tl-elle-blonde-67c665/07_model_06.jpg",
+     "bytes": 36978,
+     "sha256": "070a1535239c055da3eb705b9c9f0ac710de8eb36c12399db0095648b8c5ee55",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "08_model_07.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-tl-elle-blonde-67c665/08_model_07.jpg",
+     "bytes": 46704,
+     "sha256": "96826233a715907a1a4600063c80443c729bc02de84b11d963a4bef8234e214c",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "09_model_08.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-tl-elle-blonde-67c665/09_model_08.jpg",
+     "bytes": 43740,
+     "sha256": "6f5d090a78c94b8f62297f2567abef4600ede1a7c9cbf7f74be70aec17edc8a4",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "10_model_09.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-tl-elle-blonde-67c665/10_model_09.jpg",
+     "bytes": 27436,
+     "sha256": "bd21e8219a3ae55d6eb2f389e07ef37ce0998a7f8a0589dcc2a86c3dd7ab28fa",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "11_model_10.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-tl-elle-blonde-67c665/11_model_10.jpg",
+     "bytes": 41320,
+     "sha256": "4d8da323d69fe6af62c70e30fc95ebf7b666a1434eb8ef665091e1f3863781a7",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "12_model_11.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-tl-elle-blonde-67c665/12_model_11.jpg",
+     "bytes": 45042,
+     "sha256": "e294f55a9790e3764cee3c53566d11cbbb35585122bc1e210891359dfa03fae6",
+     "width": 900,
+     "height": 1200
+    }
+   ]
+  },
+  "elvis-tl-elle-sky-56f14f": {
+   "count": 8,
+   "files": [
+    {
+     "name": "01-fabric-akcii.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-tl-elle-sky-56f14f/01-fabric-akcii.jpg",
+     "bytes": 81398,
+     "sha256": "bf5c9e8d8ede18919e422a5fc0d0f04459e29f9875874c9252f79dcd340bffa7",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "02-model-01.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-tl-elle-sky-56f14f/02-model-01.jpg",
+     "bytes": 46704,
+     "sha256": "96826233a715907a1a4600063c80443c729bc02de84b11d963a4bef8234e214c",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "03-model-02.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-tl-elle-sky-56f14f/03-model-02.jpg",
+     "bytes": 43740,
+     "sha256": "6f5d090a78c94b8f62297f2567abef4600ede1a7c9cbf7f74be70aec17edc8a4",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "04-model-03.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-tl-elle-sky-56f14f/04-model-03.jpg",
+     "bytes": 27436,
+     "sha256": "bd21e8219a3ae55d6eb2f389e07ef37ce0998a7f8a0589dcc2a86c3dd7ab28fa",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "05-model-04.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-tl-elle-sky-56f14f/05-model-04.jpg",
+     "bytes": 41320,
+     "sha256": "4d8da323d69fe6af62c70e30fc95ebf7b666a1434eb8ef665091e1f3863781a7",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "06-model-05.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-tl-elle-sky-56f14f/06-model-05.jpg",
+     "bytes": 45042,
+     "sha256": "e294f55a9790e3764cee3c53566d11cbbb35585122bc1e210891359dfa03fae6",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "07-model-06.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-tl-elle-sky-56f14f/07-model-06.jpg",
+     "bytes": 41750,
+     "sha256": "5555bf485f9e35bd77762d6d27ac0d821e11269a736386685cfe113b0f1fd556",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "08-model-07.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-tl-elle-sky-56f14f/08-model-07.jpg",
+     "bytes": 33352,
+     "sha256": "03592d8c240d8ca3b8621d79bdd84e2697e10ba039afd05c7d58f34382442b06",
+     "width": 900,
+     "height": 1200
+    }
+   ]
+  },
+  "elvis-tl-elle-sky-ceae77": {
+   "count": 12,
+   "files": [
+    {
+     "name": "01_fabric_akcii.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-tl-elle-sky-ceae77/01_fabric_akcii.jpg",
+     "bytes": 81398,
+     "sha256": "bf5c9e8d8ede18919e422a5fc0d0f04459e29f9875874c9252f79dcd340bffa7",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "02_model_01.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-tl-elle-sky-ceae77/02_model_01.jpg",
+     "bytes": 42040,
+     "sha256": "f2ac216b9e0272ed9ad74d7fca005bdf8783391f3c2bd25cb620c8df7fa0156d",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "03_model_02.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-tl-elle-sky-ceae77/03_model_02.jpg",
+     "bytes": 38763,
+     "sha256": "14797fce80e800f0dd4a51d9051eb2a716d64e22a7ece9750955e67188a7adaf",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "04_model_03.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-tl-elle-sky-ceae77/04_model_03.jpg",
+     "bytes": 22417,
+     "sha256": "9cd9aab15d5a6ec0d1cb57c3ad8ee1538c31db6a22af5a02f0d09daf1b85b29a",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "05_model_04.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-tl-elle-sky-ceae77/05_model_04.jpg",
+     "bytes": 33849,
+     "sha256": "19ac8069e84090be7d9b3d3f3d1e8cde73c01d810025232215e727e4fd1d96c7",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "06_model_05.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-tl-elle-sky-ceae77/06_model_05.jpg",
+     "bytes": 39242,
+     "sha256": "467a4ec30aa10a1fcdaaad7b32491d954543656fe48dfd48f2d0dc4149760469",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "07_model_06.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-tl-elle-sky-ceae77/07_model_06.jpg",
+     "bytes": 36978,
+     "sha256": "070a1535239c055da3eb705b9c9f0ac710de8eb36c12399db0095648b8c5ee55",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "08_model_07.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-tl-elle-sky-ceae77/08_model_07.jpg",
+     "bytes": 46704,
+     "sha256": "96826233a715907a1a4600063c80443c729bc02de84b11d963a4bef8234e214c",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "09_model_08.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-tl-elle-sky-ceae77/09_model_08.jpg",
+     "bytes": 43740,
+     "sha256": "6f5d090a78c94b8f62297f2567abef4600ede1a7c9cbf7f74be70aec17edc8a4",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "10_model_09.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-tl-elle-sky-ceae77/10_model_09.jpg",
+     "bytes": 27436,
+     "sha256": "bd21e8219a3ae55d6eb2f389e07ef37ce0998a7f8a0589dcc2a86c3dd7ab28fa",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "11_model_10.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-tl-elle-sky-ceae77/11_model_10.jpg",
+     "bytes": 41320,
+     "sha256": "4d8da323d69fe6af62c70e30fc95ebf7b666a1434eb8ef665091e1f3863781a7",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "12_model_11.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-tl-elle-sky-ceae77/12_model_11.jpg",
+     "bytes": 45042,
+     "sha256": "e294f55a9790e3764cee3c53566d11cbbb35585122bc1e210891359dfa03fae6",
+     "width": 900,
+     "height": 1200
+    }
+   ]
+  },
+  "elvis-tl-paloma-brick-66ff77": {
+   "count": 12,
+   "files": [
+    {
+     "name": "01_fabric_akcii.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-tl-paloma-brick-66ff77/01_fabric_akcii.jpg",
+     "bytes": 36904,
+     "sha256": "8a4b506f4086c5c588c488fb93c50d6469074f05522a91aaeed7cb40c5c9411c",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "02_model_01.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-tl-paloma-brick-66ff77/02_model_01.jpg",
+     "bytes": 42040,
+     "sha256": "f2ac216b9e0272ed9ad74d7fca005bdf8783391f3c2bd25cb620c8df7fa0156d",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "03_model_02.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-tl-paloma-brick-66ff77/03_model_02.jpg",
+     "bytes": 38763,
+     "sha256": "14797fce80e800f0dd4a51d9051eb2a716d64e22a7ece9750955e67188a7adaf",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "04_model_03.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-tl-paloma-brick-66ff77/04_model_03.jpg",
+     "bytes": 22417,
+     "sha256": "9cd9aab15d5a6ec0d1cb57c3ad8ee1538c31db6a22af5a02f0d09daf1b85b29a",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "05_model_04.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-tl-paloma-brick-66ff77/05_model_04.jpg",
+     "bytes": 33849,
+     "sha256": "19ac8069e84090be7d9b3d3f3d1e8cde73c01d810025232215e727e4fd1d96c7",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "06_model_05.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-tl-paloma-brick-66ff77/06_model_05.jpg",
+     "bytes": 39242,
+     "sha256": "467a4ec30aa10a1fcdaaad7b32491d954543656fe48dfd48f2d0dc4149760469",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "07_model_06.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-tl-paloma-brick-66ff77/07_model_06.jpg",
+     "bytes": 36978,
+     "sha256": "070a1535239c055da3eb705b9c9f0ac710de8eb36c12399db0095648b8c5ee55",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "08_model_07.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-tl-paloma-brick-66ff77/08_model_07.jpg",
+     "bytes": 46704,
+     "sha256": "96826233a715907a1a4600063c80443c729bc02de84b11d963a4bef8234e214c",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "09_model_08.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-tl-paloma-brick-66ff77/09_model_08.jpg",
+     "bytes": 43740,
+     "sha256": "6f5d090a78c94b8f62297f2567abef4600ede1a7c9cbf7f74be70aec17edc8a4",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "10_model_09.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-tl-paloma-brick-66ff77/10_model_09.jpg",
+     "bytes": 27436,
+     "sha256": "bd21e8219a3ae55d6eb2f389e07ef37ce0998a7f8a0589dcc2a86c3dd7ab28fa",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "11_model_10.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-tl-paloma-brick-66ff77/11_model_10.jpg",
+     "bytes": 41320,
+     "sha256": "4d8da323d69fe6af62c70e30fc95ebf7b666a1434eb8ef665091e1f3863781a7",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "12_model_11.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-tl-paloma-brick-66ff77/12_model_11.jpg",
+     "bytes": 45042,
+     "sha256": "e294f55a9790e3764cee3c53566d11cbbb35585122bc1e210891359dfa03fae6",
+     "width": 900,
+     "height": 1200
+    }
+   ]
+  },
+  "elvis-tl-paloma-chocolate-de69d5": {
+   "count": 12,
+   "files": [
+    {
+     "name": "01_fabric_akcii.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-tl-paloma-chocolate-de69d5/01_fabric_akcii.jpg",
+     "bytes": 43576,
+     "sha256": "2a70eb454bbc1330abb69082e957283889208e201523070466f84c96390a90ed",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "02_model_01.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-tl-paloma-chocolate-de69d5/02_model_01.jpg",
+     "bytes": 42040,
+     "sha256": "f2ac216b9e0272ed9ad74d7fca005bdf8783391f3c2bd25cb620c8df7fa0156d",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "03_model_02.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-tl-paloma-chocolate-de69d5/03_model_02.jpg",
+     "bytes": 38763,
+     "sha256": "14797fce80e800f0dd4a51d9051eb2a716d64e22a7ece9750955e67188a7adaf",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "04_model_03.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-tl-paloma-chocolate-de69d5/04_model_03.jpg",
+     "bytes": 22417,
+     "sha256": "9cd9aab15d5a6ec0d1cb57c3ad8ee1538c31db6a22af5a02f0d09daf1b85b29a",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "05_model_04.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-tl-paloma-chocolate-de69d5/05_model_04.jpg",
+     "bytes": 33849,
+     "sha256": "19ac8069e84090be7d9b3d3f3d1e8cde73c01d810025232215e727e4fd1d96c7",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "06_model_05.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-tl-paloma-chocolate-de69d5/06_model_05.jpg",
+     "bytes": 39242,
+     "sha256": "467a4ec30aa10a1fcdaaad7b32491d954543656fe48dfd48f2d0dc4149760469",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "07_model_06.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-tl-paloma-chocolate-de69d5/07_model_06.jpg",
+     "bytes": 36978,
+     "sha256": "070a1535239c055da3eb705b9c9f0ac710de8eb36c12399db0095648b8c5ee55",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "08_model_07.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-tl-paloma-chocolate-de69d5/08_model_07.jpg",
+     "bytes": 46704,
+     "sha256": "96826233a715907a1a4600063c80443c729bc02de84b11d963a4bef8234e214c",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "09_model_08.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-tl-paloma-chocolate-de69d5/09_model_08.jpg",
+     "bytes": 43740,
+     "sha256": "6f5d090a78c94b8f62297f2567abef4600ede1a7c9cbf7f74be70aec17edc8a4",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "10_model_09.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-tl-paloma-chocolate-de69d5/10_model_09.jpg",
+     "bytes": 27436,
+     "sha256": "bd21e8219a3ae55d6eb2f389e07ef37ce0998a7f8a0589dcc2a86c3dd7ab28fa",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "11_model_10.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-tl-paloma-chocolate-de69d5/11_model_10.jpg",
+     "bytes": 41320,
+     "sha256": "4d8da323d69fe6af62c70e30fc95ebf7b666a1434eb8ef665091e1f3863781a7",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "12_model_11.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-tl-paloma-chocolate-de69d5/12_model_11.jpg",
+     "bytes": 45042,
+     "sha256": "e294f55a9790e3764cee3c53566d11cbbb35585122bc1e210891359dfa03fae6",
+     "width": 900,
+     "height": 1200
+    }
+   ]
+  },
+  "elvis-tl-paloma-forest-780318": {
+   "count": 12,
+   "files": [
+    {
+     "name": "01_fabric_akcii.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-tl-paloma-forest-780318/01_fabric_akcii.jpg",
+     "bytes": 36074,
+     "sha256": "21a15ff3f1b3e3cddce2e3a0cd5cfef8ae4784451cdab68af3c64ede79809f61",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "02_model_01.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-tl-paloma-forest-780318/02_model_01.jpg",
+     "bytes": 42040,
+     "sha256": "f2ac216b9e0272ed9ad74d7fca005bdf8783391f3c2bd25cb620c8df7fa0156d",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "03_model_02.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-tl-paloma-forest-780318/03_model_02.jpg",
+     "bytes": 38763,
+     "sha256": "14797fce80e800f0dd4a51d9051eb2a716d64e22a7ece9750955e67188a7adaf",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "04_model_03.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-tl-paloma-forest-780318/04_model_03.jpg",
+     "bytes": 22417,
+     "sha256": "9cd9aab15d5a6ec0d1cb57c3ad8ee1538c31db6a22af5a02f0d09daf1b85b29a",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "05_model_04.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-tl-paloma-forest-780318/05_model_04.jpg",
+     "bytes": 33849,
+     "sha256": "19ac8069e84090be7d9b3d3f3d1e8cde73c01d810025232215e727e4fd1d96c7",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "06_model_05.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-tl-paloma-forest-780318/06_model_05.jpg",
+     "bytes": 39242,
+     "sha256": "467a4ec30aa10a1fcdaaad7b32491d954543656fe48dfd48f2d0dc4149760469",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "07_model_06.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-tl-paloma-forest-780318/07_model_06.jpg",
+     "bytes": 36978,
+     "sha256": "070a1535239c055da3eb705b9c9f0ac710de8eb36c12399db0095648b8c5ee55",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "08_model_07.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-tl-paloma-forest-780318/08_model_07.jpg",
+     "bytes": 46704,
+     "sha256": "96826233a715907a1a4600063c80443c729bc02de84b11d963a4bef8234e214c",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "09_model_08.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-tl-paloma-forest-780318/09_model_08.jpg",
+     "bytes": 43740,
+     "sha256": "6f5d090a78c94b8f62297f2567abef4600ede1a7c9cbf7f74be70aec17edc8a4",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "10_model_09.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-tl-paloma-forest-780318/10_model_09.jpg",
+     "bytes": 27436,
+     "sha256": "bd21e8219a3ae55d6eb2f389e07ef37ce0998a7f8a0589dcc2a86c3dd7ab28fa",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "11_model_10.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-tl-paloma-forest-780318/11_model_10.jpg",
+     "bytes": 41320,
+     "sha256": "4d8da323d69fe6af62c70e30fc95ebf7b666a1434eb8ef665091e1f3863781a7",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "12_model_11.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-tl-paloma-forest-780318/12_model_11.jpg",
+     "bytes": 45042,
+     "sha256": "e294f55a9790e3764cee3c53566d11cbbb35585122bc1e210891359dfa03fae6",
+     "width": 900,
+     "height": 1200
+    }
+   ]
+  },
+  "elvis-tl-paloma-iron-23a2e0": {
+   "count": 12,
+   "files": [
+    {
+     "name": "01_fabric_akcii.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-tl-paloma-iron-23a2e0/01_fabric_akcii.jpg",
+     "bytes": 43446,
+     "sha256": "27f614eb8e6256c1a5e24f099709086a64bf710fbc8374b1b7bbdfed0f631166",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "02_model_01.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-tl-paloma-iron-23a2e0/02_model_01.jpg",
+     "bytes": 42040,
+     "sha256": "f2ac216b9e0272ed9ad74d7fca005bdf8783391f3c2bd25cb620c8df7fa0156d",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "03_model_02.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-tl-paloma-iron-23a2e0/03_model_02.jpg",
+     "bytes": 38763,
+     "sha256": "14797fce80e800f0dd4a51d9051eb2a716d64e22a7ece9750955e67188a7adaf",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "04_model_03.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-tl-paloma-iron-23a2e0/04_model_03.jpg",
+     "bytes": 22417,
+     "sha256": "9cd9aab15d5a6ec0d1cb57c3ad8ee1538c31db6a22af5a02f0d09daf1b85b29a",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "05_model_04.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-tl-paloma-iron-23a2e0/05_model_04.jpg",
+     "bytes": 33849,
+     "sha256": "19ac8069e84090be7d9b3d3f3d1e8cde73c01d810025232215e727e4fd1d96c7",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "06_model_05.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-tl-paloma-iron-23a2e0/06_model_05.jpg",
+     "bytes": 39242,
+     "sha256": "467a4ec30aa10a1fcdaaad7b32491d954543656fe48dfd48f2d0dc4149760469",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "07_model_06.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-tl-paloma-iron-23a2e0/07_model_06.jpg",
+     "bytes": 36978,
+     "sha256": "070a1535239c055da3eb705b9c9f0ac710de8eb36c12399db0095648b8c5ee55",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "08_model_07.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-tl-paloma-iron-23a2e0/08_model_07.jpg",
+     "bytes": 46704,
+     "sha256": "96826233a715907a1a4600063c80443c729bc02de84b11d963a4bef8234e214c",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "09_model_08.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-tl-paloma-iron-23a2e0/09_model_08.jpg",
+     "bytes": 43740,
+     "sha256": "6f5d090a78c94b8f62297f2567abef4600ede1a7c9cbf7f74be70aec17edc8a4",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "10_model_09.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-tl-paloma-iron-23a2e0/10_model_09.jpg",
+     "bytes": 27436,
+     "sha256": "bd21e8219a3ae55d6eb2f389e07ef37ce0998a7f8a0589dcc2a86c3dd7ab28fa",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "11_model_10.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-tl-paloma-iron-23a2e0/11_model_10.jpg",
+     "bytes": 41320,
+     "sha256": "4d8da323d69fe6af62c70e30fc95ebf7b666a1434eb8ef665091e1f3863781a7",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "12_model_11.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/elvis-tl-paloma-iron-23a2e0/12_model_11.jpg",
+     "bytes": 45042,
+     "sha256": "e294f55a9790e3764cee3c53566d11cbbb35585122bc1e210891359dfa03fae6",
+     "width": 900,
+     "height": 1200
+    }
+   ]
+  },
+  "mayya-biv-merino-nut-k-284a59": {
+   "count": 9,
+   "files": [
+    {
+     "name": "01_fabric_akcii.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/mayya-biv-merino-nut-k-284a59/01_fabric_akcii.jpg",
+     "bytes": 57249,
+     "sha256": "0c5d21b87e88b86d9b27d41d74aaf9174305fedf716df41ad3a6d1b752b0b253",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "02_model_01.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/mayya-biv-merino-nut-k-284a59/02_model_01.jpg",
+     "bytes": 50045,
+     "sha256": "b820ca270ff4c3e812a23124d16a2e9d0e47305dfb7f652eb9640ae744ea2e9a",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "03_model_02.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/mayya-biv-merino-nut-k-284a59/03_model_02.jpg",
+     "bytes": 57861,
+     "sha256": "00246f4f564e889d489d0f55d02208af98b1f9ec6e919331f7f5cbb546c04091",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "04_model_03.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/mayya-biv-merino-nut-k-284a59/04_model_03.jpg",
+     "bytes": 55377,
+     "sha256": "4bd7414f081940ff0285f84245d94b8560558016cef519d733467219665f236a",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "05_model_04.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/mayya-biv-merino-nut-k-284a59/05_model_04.jpg",
+     "bytes": 45242,
+     "sha256": "77e311be9d813c9589c2e52aae7d9ba962b78084844de30023b936fafedfeba4",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "06_model_05.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/mayya-biv-merino-nut-k-284a59/06_model_05.jpg",
+     "bytes": 43005,
+     "sha256": "43e12084ead2e8daa0d31f99cb9a4cf0cfeae742df0f3142ac33c0fcdf059595",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "07_model_06.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/mayya-biv-merino-nut-k-284a59/07_model_06.jpg",
+     "bytes": 75086,
+     "sha256": "3e30e33c757cce506086fb0f8b9ff2721be462b55202cc3d97eb1d216baa2d7a",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "08_model_07.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/mayya-biv-merino-nut-k-284a59/08_model_07.jpg",
+     "bytes": 56253,
+     "sha256": "931668ac78403fa2f98b6c8b2ee86d11614caad91613cfd3cbbb16de70c2c8a4",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "09_model_08.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/mayya-biv-merino-nut-k-284a59/09_model_08.jpg",
+     "bytes": 56959,
+     "sha256": "fe20bf85ca5a8ea76e7fcef8f2b15ed965bcdedea67c450665a0587410a7160b",
+     "width": 900,
+     "height": 1200
+    }
+   ]
+  },
+  "mayya-biv-sense-03-plum-k-2e83d5": {
+   "count": 9,
+   "files": [
+    {
+     "name": "01_fabric_akcii.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/mayya-biv-sense-03-plum-k-2e83d5/01_fabric_akcii.jpg",
+     "bytes": 136216,
+     "sha256": "85b72328b17ffc8f0e908fc9d8d9be9b30188bcf18bd5d4f6b9a5594a6fa5630",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "02_model_01.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/mayya-biv-sense-03-plum-k-2e83d5/02_model_01.jpg",
+     "bytes": 50045,
+     "sha256": "b820ca270ff4c3e812a23124d16a2e9d0e47305dfb7f652eb9640ae744ea2e9a",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "03_model_02.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/mayya-biv-sense-03-plum-k-2e83d5/03_model_02.jpg",
+     "bytes": 57861,
+     "sha256": "00246f4f564e889d489d0f55d02208af98b1f9ec6e919331f7f5cbb546c04091",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "04_model_03.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/mayya-biv-sense-03-plum-k-2e83d5/04_model_03.jpg",
+     "bytes": 55377,
+     "sha256": "4bd7414f081940ff0285f84245d94b8560558016cef519d733467219665f236a",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "05_model_04.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/mayya-biv-sense-03-plum-k-2e83d5/05_model_04.jpg",
+     "bytes": 45242,
+     "sha256": "77e311be9d813c9589c2e52aae7d9ba962b78084844de30023b936fafedfeba4",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "06_model_05.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/mayya-biv-sense-03-plum-k-2e83d5/06_model_05.jpg",
+     "bytes": 43005,
+     "sha256": "43e12084ead2e8daa0d31f99cb9a4cf0cfeae742df0f3142ac33c0fcdf059595",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "07_model_06.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/mayya-biv-sense-03-plum-k-2e83d5/07_model_06.jpg",
+     "bytes": 75086,
+     "sha256": "3e30e33c757cce506086fb0f8b9ff2721be462b55202cc3d97eb1d216baa2d7a",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "08_model_07.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/mayya-biv-sense-03-plum-k-2e83d5/08_model_07.jpg",
+     "bytes": 56253,
+     "sha256": "931668ac78403fa2f98b6c8b2ee86d11614caad91613cfd3cbbb16de70c2c8a4",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "09_model_08.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/mayya-biv-sense-03-plum-k-2e83d5/09_model_08.jpg",
+     "bytes": 56959,
+     "sha256": "fe20bf85ca5a8ea76e7fcef8f2b15ed965bcdedea67c450665a0587410a7160b",
+     "width": 900,
+     "height": 1200
+    }
+   ]
+  },
+  "mayya-lts-camel-denim-f2913c": {
+   "count": 9,
+   "files": [
+    {
+     "name": "01_fabric_akcii.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/mayya-lts-camel-denim-f2913c/01_fabric_akcii.jpg",
+     "bytes": 47728,
+     "sha256": "cb63d3d80ed5fb38fe0c1ff94e02024a415af90298ec1b03a3f3a8610a0cee74",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "02_model_01.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/mayya-lts-camel-denim-f2913c/02_model_01.jpg",
+     "bytes": 50045,
+     "sha256": "b820ca270ff4c3e812a23124d16a2e9d0e47305dfb7f652eb9640ae744ea2e9a",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "03_model_02.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/mayya-lts-camel-denim-f2913c/03_model_02.jpg",
+     "bytes": 57861,
+     "sha256": "00246f4f564e889d489d0f55d02208af98b1f9ec6e919331f7f5cbb546c04091",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "04_model_03.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/mayya-lts-camel-denim-f2913c/04_model_03.jpg",
+     "bytes": 55377,
+     "sha256": "4bd7414f081940ff0285f84245d94b8560558016cef519d733467219665f236a",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "05_model_04.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/mayya-lts-camel-denim-f2913c/05_model_04.jpg",
+     "bytes": 45242,
+     "sha256": "77e311be9d813c9589c2e52aae7d9ba962b78084844de30023b936fafedfeba4",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "06_model_05.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/mayya-lts-camel-denim-f2913c/06_model_05.jpg",
+     "bytes": 43005,
+     "sha256": "43e12084ead2e8daa0d31f99cb9a4cf0cfeae742df0f3142ac33c0fcdf059595",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "07_model_06.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/mayya-lts-camel-denim-f2913c/07_model_06.jpg",
+     "bytes": 75086,
+     "sha256": "3e30e33c757cce506086fb0f8b9ff2721be462b55202cc3d97eb1d216baa2d7a",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "08_model_07.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/mayya-lts-camel-denim-f2913c/08_model_07.jpg",
+     "bytes": 56253,
+     "sha256": "931668ac78403fa2f98b6c8b2ee86d11614caad91613cfd3cbbb16de70c2c8a4",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "09_model_08.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/mayya-lts-camel-denim-f2913c/09_model_08.jpg",
+     "bytes": 56959,
+     "sha256": "fe20bf85ca5a8ea76e7fcef8f2b15ed965bcdedea67c450665a0587410a7160b",
+     "width": 900,
+     "height": 1200
+    }
+   ]
+  },
+  "mayya-lts-camel-yellow-256ecc": {
+   "count": 9,
+   "files": [
+    {
+     "name": "01_fabric_akcii.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/mayya-lts-camel-yellow-256ecc/01_fabric_akcii.jpg",
+     "bytes": 80329,
+     "sha256": "557e06236cfefd28c97b9803d0807040b24caf7de7f5802dcf2349e69b3a3d9e",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "02_model_01.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/mayya-lts-camel-yellow-256ecc/02_model_01.jpg",
+     "bytes": 50045,
+     "sha256": "b820ca270ff4c3e812a23124d16a2e9d0e47305dfb7f652eb9640ae744ea2e9a",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "03_model_02.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/mayya-lts-camel-yellow-256ecc/03_model_02.jpg",
+     "bytes": 57861,
+     "sha256": "00246f4f564e889d489d0f55d02208af98b1f9ec6e919331f7f5cbb546c04091",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "04_model_03.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/mayya-lts-camel-yellow-256ecc/04_model_03.jpg",
+     "bytes": 55377,
+     "sha256": "4bd7414f081940ff0285f84245d94b8560558016cef519d733467219665f236a",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "05_model_04.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/mayya-lts-camel-yellow-256ecc/05_model_04.jpg",
+     "bytes": 45242,
+     "sha256": "77e311be9d813c9589c2e52aae7d9ba962b78084844de30023b936fafedfeba4",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "06_model_05.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/mayya-lts-camel-yellow-256ecc/06_model_05.jpg",
+     "bytes": 43005,
+     "sha256": "43e12084ead2e8daa0d31f99cb9a4cf0cfeae742df0f3142ac33c0fcdf059595",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "07_model_06.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/mayya-lts-camel-yellow-256ecc/07_model_06.jpg",
+     "bytes": 75086,
+     "sha256": "3e30e33c757cce506086fb0f8b9ff2721be462b55202cc3d97eb1d216baa2d7a",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "08_model_07.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/mayya-lts-camel-yellow-256ecc/08_model_07.jpg",
+     "bytes": 56253,
+     "sha256": "931668ac78403fa2f98b6c8b2ee86d11614caad91613cfd3cbbb16de70c2c8a4",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "09_model_08.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/mayya-lts-camel-yellow-256ecc/09_model_08.jpg",
+     "bytes": 56959,
+     "sha256": "fe20bf85ca5a8ea76e7fcef8f2b15ed965bcdedea67c450665a0587410a7160b",
+     "width": 900,
+     "height": 1200
+    }
+   ]
+  },
+  "mayya-lts-lounge-11-k-7a58e2": {
+   "count": 9,
+   "files": [
+    {
+     "name": "01_fabric_akcii.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/mayya-lts-lounge-11-k-7a58e2/01_fabric_akcii.jpg",
+     "bytes": 46166,
+     "sha256": "672b50cf8ed598bfe12f2efc9c88ab5e8648d6ca0f4738cc5d2a7d49151e2812",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "02_model_01.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/mayya-lts-lounge-11-k-7a58e2/02_model_01.jpg",
+     "bytes": 50045,
+     "sha256": "b820ca270ff4c3e812a23124d16a2e9d0e47305dfb7f652eb9640ae744ea2e9a",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "03_model_02.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/mayya-lts-lounge-11-k-7a58e2/03_model_02.jpg",
+     "bytes": 57861,
+     "sha256": "00246f4f564e889d489d0f55d02208af98b1f9ec6e919331f7f5cbb546c04091",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "04_model_03.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/mayya-lts-lounge-11-k-7a58e2/04_model_03.jpg",
+     "bytes": 55377,
+     "sha256": "4bd7414f081940ff0285f84245d94b8560558016cef519d733467219665f236a",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "05_model_04.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/mayya-lts-lounge-11-k-7a58e2/05_model_04.jpg",
+     "bytes": 45242,
+     "sha256": "77e311be9d813c9589c2e52aae7d9ba962b78084844de30023b936fafedfeba4",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "06_model_05.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/mayya-lts-lounge-11-k-7a58e2/06_model_05.jpg",
+     "bytes": 43005,
+     "sha256": "43e12084ead2e8daa0d31f99cb9a4cf0cfeae742df0f3142ac33c0fcdf059595",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "07_model_06.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/mayya-lts-lounge-11-k-7a58e2/07_model_06.jpg",
+     "bytes": 75086,
+     "sha256": "3e30e33c757cce506086fb0f8b9ff2721be462b55202cc3d97eb1d216baa2d7a",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "08_model_07.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/mayya-lts-lounge-11-k-7a58e2/08_model_07.jpg",
+     "bytes": 56253,
+     "sha256": "931668ac78403fa2f98b6c8b2ee86d11614caad91613cfd3cbbb16de70c2c8a4",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "09_model_08.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/mayya-lts-lounge-11-k-7a58e2/09_model_08.jpg",
+     "bytes": 56959,
+     "sha256": "fe20bf85ca5a8ea76e7fcef8f2b15ed965bcdedea67c450665a0587410a7160b",
+     "width": 900,
+     "height": 1200
+    }
+   ]
+  },
+  "mayya-lts-lounge-14-k-451fdb": {
+   "count": 9,
+   "files": [
+    {
+     "name": "01_fabric_akcii.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/mayya-lts-lounge-14-k-451fdb/01_fabric_akcii.jpg",
+     "bytes": 44560,
+     "sha256": "e4133f59119f9b7dec75de35fdf6d567d7ba6ea93a59953815ec8badfdc78a31",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "02_model_01.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/mayya-lts-lounge-14-k-451fdb/02_model_01.jpg",
+     "bytes": 50045,
+     "sha256": "b820ca270ff4c3e812a23124d16a2e9d0e47305dfb7f652eb9640ae744ea2e9a",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "03_model_02.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/mayya-lts-lounge-14-k-451fdb/03_model_02.jpg",
+     "bytes": 57861,
+     "sha256": "00246f4f564e889d489d0f55d02208af98b1f9ec6e919331f7f5cbb546c04091",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "04_model_03.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/mayya-lts-lounge-14-k-451fdb/04_model_03.jpg",
+     "bytes": 55377,
+     "sha256": "4bd7414f081940ff0285f84245d94b8560558016cef519d733467219665f236a",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "05_model_04.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/mayya-lts-lounge-14-k-451fdb/05_model_04.jpg",
+     "bytes": 45242,
+     "sha256": "77e311be9d813c9589c2e52aae7d9ba962b78084844de30023b936fafedfeba4",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "06_model_05.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/mayya-lts-lounge-14-k-451fdb/06_model_05.jpg",
+     "bytes": 43005,
+     "sha256": "43e12084ead2e8daa0d31f99cb9a4cf0cfeae742df0f3142ac33c0fcdf059595",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "07_model_06.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/mayya-lts-lounge-14-k-451fdb/07_model_06.jpg",
+     "bytes": 75086,
+     "sha256": "3e30e33c757cce506086fb0f8b9ff2721be462b55202cc3d97eb1d216baa2d7a",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "08_model_07.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/mayya-lts-lounge-14-k-451fdb/08_model_07.jpg",
+     "bytes": 56253,
+     "sha256": "931668ac78403fa2f98b6c8b2ee86d11614caad91613cfd3cbbb16de70c2c8a4",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "09_model_08.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/mayya-lts-lounge-14-k-451fdb/09_model_08.jpg",
+     "bytes": 56959,
+     "sha256": "fe20bf85ca5a8ea76e7fcef8f2b15ed965bcdedea67c450665a0587410a7160b",
+     "width": 900,
+     "height": 1200
+    }
+   ]
+  },
+  "mayya-lts-lounge-26-k-2db066": {
+   "count": 9,
+   "files": [
+    {
+     "name": "01_fabric_akcii.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/mayya-lts-lounge-26-k-2db066/01_fabric_akcii.jpg",
+     "bytes": 57131,
+     "sha256": "0df4b79037232781505e5dbf188500b8382c22ac173422ce6559b8bd5a037875",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "02_model_01.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/mayya-lts-lounge-26-k-2db066/02_model_01.jpg",
+     "bytes": 50045,
+     "sha256": "b820ca270ff4c3e812a23124d16a2e9d0e47305dfb7f652eb9640ae744ea2e9a",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "03_model_02.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/mayya-lts-lounge-26-k-2db066/03_model_02.jpg",
+     "bytes": 57861,
+     "sha256": "00246f4f564e889d489d0f55d02208af98b1f9ec6e919331f7f5cbb546c04091",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "04_model_03.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/mayya-lts-lounge-26-k-2db066/04_model_03.jpg",
+     "bytes": 55377,
+     "sha256": "4bd7414f081940ff0285f84245d94b8560558016cef519d733467219665f236a",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "05_model_04.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/mayya-lts-lounge-26-k-2db066/05_model_04.jpg",
+     "bytes": 45242,
+     "sha256": "77e311be9d813c9589c2e52aae7d9ba962b78084844de30023b936fafedfeba4",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "06_model_05.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/mayya-lts-lounge-26-k-2db066/06_model_05.jpg",
+     "bytes": 43005,
+     "sha256": "43e12084ead2e8daa0d31f99cb9a4cf0cfeae742df0f3142ac33c0fcdf059595",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "07_model_06.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/mayya-lts-lounge-26-k-2db066/07_model_06.jpg",
+     "bytes": 75086,
+     "sha256": "3e30e33c757cce506086fb0f8b9ff2721be462b55202cc3d97eb1d216baa2d7a",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "08_model_07.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/mayya-lts-lounge-26-k-2db066/08_model_07.jpg",
+     "bytes": 56253,
+     "sha256": "931668ac78403fa2f98b6c8b2ee86d11614caad91613cfd3cbbb16de70c2c8a4",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "09_model_08.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/mayya-lts-lounge-26-k-2db066/09_model_08.jpg",
+     "bytes": 56959,
+     "sha256": "fe20bf85ca5a8ea76e7fcef8f2b15ed965bcdedea67c450665a0587410a7160b",
+     "width": 900,
+     "height": 1200
+    }
+   ]
+  },
+  "mayya-lts-newtone-aqua-blue-k-085703": {
+   "count": 9,
+   "files": [
+    {
+     "name": "01_fabric_akcii.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/mayya-lts-newtone-aqua-blue-k-085703/01_fabric_akcii.jpg",
+     "bytes": 58057,
+     "sha256": "6024e94fab6f196cf226c66a30c66b9f5e58e394f24a37e6f09469a748e4c78a",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "02_model_01.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/mayya-lts-newtone-aqua-blue-k-085703/02_model_01.jpg",
+     "bytes": 50045,
+     "sha256": "b820ca270ff4c3e812a23124d16a2e9d0e47305dfb7f652eb9640ae744ea2e9a",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "03_model_02.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/mayya-lts-newtone-aqua-blue-k-085703/03_model_02.jpg",
+     "bytes": 57861,
+     "sha256": "00246f4f564e889d489d0f55d02208af98b1f9ec6e919331f7f5cbb546c04091",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "04_model_03.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/mayya-lts-newtone-aqua-blue-k-085703/04_model_03.jpg",
+     "bytes": 55377,
+     "sha256": "4bd7414f081940ff0285f84245d94b8560558016cef519d733467219665f236a",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "05_model_04.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/mayya-lts-newtone-aqua-blue-k-085703/05_model_04.jpg",
+     "bytes": 45242,
+     "sha256": "77e311be9d813c9589c2e52aae7d9ba962b78084844de30023b936fafedfeba4",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "06_model_05.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/mayya-lts-newtone-aqua-blue-k-085703/06_model_05.jpg",
+     "bytes": 43005,
+     "sha256": "43e12084ead2e8daa0d31f99cb9a4cf0cfeae742df0f3142ac33c0fcdf059595",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "07_model_06.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/mayya-lts-newtone-aqua-blue-k-085703/07_model_06.jpg",
+     "bytes": 75086,
+     "sha256": "3e30e33c757cce506086fb0f8b9ff2721be462b55202cc3d97eb1d216baa2d7a",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "08_model_07.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/mayya-lts-newtone-aqua-blue-k-085703/08_model_07.jpg",
+     "bytes": 56253,
+     "sha256": "931668ac78403fa2f98b6c8b2ee86d11614caad91613cfd3cbbb16de70c2c8a4",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "09_model_08.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/mayya-lts-newtone-aqua-blue-k-085703/09_model_08.jpg",
+     "bytes": 56959,
+     "sha256": "fe20bf85ca5a8ea76e7fcef8f2b15ed965bcdedea67c450665a0587410a7160b",
+     "width": 900,
+     "height": 1200
+    }
+   ]
+  },
+  "mayya-lts-newtone-peach-k-8c021d": {
+   "count": 9,
+   "files": [
+    {
+     "name": "01_fabric_akcii.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/mayya-lts-newtone-peach-k-8c021d/01_fabric_akcii.jpg",
+     "bytes": 61072,
+     "sha256": "709f12c90cb4929c526ada96eff608f01a07347610f2aa55bde793f8a00992a0",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "02_model_01.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/mayya-lts-newtone-peach-k-8c021d/02_model_01.jpg",
+     "bytes": 50045,
+     "sha256": "b820ca270ff4c3e812a23124d16a2e9d0e47305dfb7f652eb9640ae744ea2e9a",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "03_model_02.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/mayya-lts-newtone-peach-k-8c021d/03_model_02.jpg",
+     "bytes": 57861,
+     "sha256": "00246f4f564e889d489d0f55d02208af98b1f9ec6e919331f7f5cbb546c04091",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "04_model_03.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/mayya-lts-newtone-peach-k-8c021d/04_model_03.jpg",
+     "bytes": 55377,
+     "sha256": "4bd7414f081940ff0285f84245d94b8560558016cef519d733467219665f236a",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "05_model_04.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/mayya-lts-newtone-peach-k-8c021d/05_model_04.jpg",
+     "bytes": 45242,
+     "sha256": "77e311be9d813c9589c2e52aae7d9ba962b78084844de30023b936fafedfeba4",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "06_model_05.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/mayya-lts-newtone-peach-k-8c021d/06_model_05.jpg",
+     "bytes": 43005,
+     "sha256": "43e12084ead2e8daa0d31f99cb9a4cf0cfeae742df0f3142ac33c0fcdf059595",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "07_model_06.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/mayya-lts-newtone-peach-k-8c021d/07_model_06.jpg",
+     "bytes": 75086,
+     "sha256": "3e30e33c757cce506086fb0f8b9ff2721be462b55202cc3d97eb1d216baa2d7a",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "08_model_07.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/mayya-lts-newtone-peach-k-8c021d/08_model_07.jpg",
+     "bytes": 56253,
+     "sha256": "931668ac78403fa2f98b6c8b2ee86d11614caad91613cfd3cbbb16de70c2c8a4",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "09_model_08.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/mayya-lts-newtone-peach-k-8c021d/09_model_08.jpg",
+     "bytes": 56959,
+     "sha256": "fe20bf85ca5a8ea76e7fcef8f2b15ed965bcdedea67c450665a0587410a7160b",
+     "width": 900,
+     "height": 1200
+    }
+   ]
+  },
+  "mayya-tl-prince-04-k-ac9e7f": {
+   "count": 9,
+   "files": [
+    {
+     "name": "01_fabric_akcii.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/mayya-tl-prince-04-k-ac9e7f/01_fabric_akcii.jpg",
+     "bytes": 89158,
+     "sha256": "9a7c38c28898740603e1e4bf0f22cc7a057506cc182d44588bd80b1685a93010",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "02_model_01.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/mayya-tl-prince-04-k-ac9e7f/02_model_01.jpg",
+     "bytes": 50045,
+     "sha256": "b820ca270ff4c3e812a23124d16a2e9d0e47305dfb7f652eb9640ae744ea2e9a",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "03_model_02.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/mayya-tl-prince-04-k-ac9e7f/03_model_02.jpg",
+     "bytes": 57861,
+     "sha256": "00246f4f564e889d489d0f55d02208af98b1f9ec6e919331f7f5cbb546c04091",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "04_model_03.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/mayya-tl-prince-04-k-ac9e7f/04_model_03.jpg",
+     "bytes": 55377,
+     "sha256": "4bd7414f081940ff0285f84245d94b8560558016cef519d733467219665f236a",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "05_model_04.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/mayya-tl-prince-04-k-ac9e7f/05_model_04.jpg",
+     "bytes": 45242,
+     "sha256": "77e311be9d813c9589c2e52aae7d9ba962b78084844de30023b936fafedfeba4",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "06_model_05.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/mayya-tl-prince-04-k-ac9e7f/06_model_05.jpg",
+     "bytes": 43005,
+     "sha256": "43e12084ead2e8daa0d31f99cb9a4cf0cfeae742df0f3142ac33c0fcdf059595",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "07_model_06.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/mayya-tl-prince-04-k-ac9e7f/07_model_06.jpg",
+     "bytes": 75086,
+     "sha256": "3e30e33c757cce506086fb0f8b9ff2721be462b55202cc3d97eb1d216baa2d7a",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "08_model_07.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/mayya-tl-prince-04-k-ac9e7f/08_model_07.jpg",
+     "bytes": 56253,
+     "sha256": "931668ac78403fa2f98b6c8b2ee86d11614caad91613cfd3cbbb16de70c2c8a4",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "09_model_08.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/mayya-tl-prince-04-k-ac9e7f/09_model_08.jpg",
+     "bytes": 56959,
+     "sha256": "fe20bf85ca5a8ea76e7fcef8f2b15ed965bcdedea67c450665a0587410a7160b",
+     "width": 900,
+     "height": 1200
+    }
+   ]
+  },
+  "mayya-tl-prince-14-k-864023": {
+   "count": 9,
+   "files": [
+    {
+     "name": "01_fabric_akcii.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/mayya-tl-prince-14-k-864023/01_fabric_akcii.jpg",
+     "bytes": 110978,
+     "sha256": "5b347940cdf968fc7d3fa0fd64c71815325bf09194846002769aa47e4f3b0a97",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "02_model_01.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/mayya-tl-prince-14-k-864023/02_model_01.jpg",
+     "bytes": 50045,
+     "sha256": "b820ca270ff4c3e812a23124d16a2e9d0e47305dfb7f652eb9640ae744ea2e9a",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "03_model_02.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/mayya-tl-prince-14-k-864023/03_model_02.jpg",
+     "bytes": 57861,
+     "sha256": "00246f4f564e889d489d0f55d02208af98b1f9ec6e919331f7f5cbb546c04091",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "04_model_03.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/mayya-tl-prince-14-k-864023/04_model_03.jpg",
+     "bytes": 55377,
+     "sha256": "4bd7414f081940ff0285f84245d94b8560558016cef519d733467219665f236a",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "05_model_04.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/mayya-tl-prince-14-k-864023/05_model_04.jpg",
+     "bytes": 45242,
+     "sha256": "77e311be9d813c9589c2e52aae7d9ba962b78084844de30023b936fafedfeba4",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "06_model_05.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/mayya-tl-prince-14-k-864023/06_model_05.jpg",
+     "bytes": 43005,
+     "sha256": "43e12084ead2e8daa0d31f99cb9a4cf0cfeae742df0f3142ac33c0fcdf059595",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "07_model_06.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/mayya-tl-prince-14-k-864023/07_model_06.jpg",
+     "bytes": 75086,
+     "sha256": "3e30e33c757cce506086fb0f8b9ff2721be462b55202cc3d97eb1d216baa2d7a",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "08_model_07.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/mayya-tl-prince-14-k-864023/08_model_07.jpg",
+     "bytes": 56253,
+     "sha256": "931668ac78403fa2f98b6c8b2ee86d11614caad91613cfd3cbbb16de70c2c8a4",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "09_model_08.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/mayya-tl-prince-14-k-864023/09_model_08.jpg",
+     "bytes": 56959,
+     "sha256": "fe20bf85ca5a8ea76e7fcef8f2b15ed965bcdedea67c450665a0587410a7160b",
+     "width": 900,
+     "height": 1200
+    }
+   ]
+  },
+  "mayya-tl-softy-blue-e6f868": {
+   "count": 9,
+   "files": [
+    {
+     "name": "01_fabric_akcii.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/mayya-tl-softy-blue-e6f868/01_fabric_akcii.jpg",
+     "bytes": 69554,
+     "sha256": "5824588cd9cbe340e417d45486db18f3e0b69a87b883d0fb2bb9d3c4efb9d725",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "02_model_01.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/mayya-tl-softy-blue-e6f868/02_model_01.jpg",
+     "bytes": 50045,
+     "sha256": "b820ca270ff4c3e812a23124d16a2e9d0e47305dfb7f652eb9640ae744ea2e9a",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "03_model_02.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/mayya-tl-softy-blue-e6f868/03_model_02.jpg",
+     "bytes": 57861,
+     "sha256": "00246f4f564e889d489d0f55d02208af98b1f9ec6e919331f7f5cbb546c04091",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "04_model_03.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/mayya-tl-softy-blue-e6f868/04_model_03.jpg",
+     "bytes": 55377,
+     "sha256": "4bd7414f081940ff0285f84245d94b8560558016cef519d733467219665f236a",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "05_model_04.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/mayya-tl-softy-blue-e6f868/05_model_04.jpg",
+     "bytes": 45242,
+     "sha256": "77e311be9d813c9589c2e52aae7d9ba962b78084844de30023b936fafedfeba4",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "06_model_05.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/mayya-tl-softy-blue-e6f868/06_model_05.jpg",
+     "bytes": 43005,
+     "sha256": "43e12084ead2e8daa0d31f99cb9a4cf0cfeae742df0f3142ac33c0fcdf059595",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "07_model_06.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/mayya-tl-softy-blue-e6f868/07_model_06.jpg",
+     "bytes": 75086,
+     "sha256": "3e30e33c757cce506086fb0f8b9ff2721be462b55202cc3d97eb1d216baa2d7a",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "08_model_07.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/mayya-tl-softy-blue-e6f868/08_model_07.jpg",
+     "bytes": 56253,
+     "sha256": "931668ac78403fa2f98b6c8b2ee86d11614caad91613cfd3cbbb16de70c2c8a4",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "09_model_08.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/mayya-tl-softy-blue-e6f868/09_model_08.jpg",
+     "bytes": 56959,
+     "sha256": "fe20bf85ca5a8ea76e7fcef8f2b15ed965bcdedea67c450665a0587410a7160b",
+     "width": 900,
+     "height": 1200
+    }
+   ]
+  },
+  "mayya-tl-softy-pebble-f4c97f": {
+   "count": 9,
+   "files": [
+    {
+     "name": "01_fabric_akcii.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/mayya-tl-softy-pebble-f4c97f/01_fabric_akcii.jpg",
+     "bytes": 101826,
+     "sha256": "09ae76264efb04084c126befd12ebec1dbb44783daf63ecee274b05afb0a2d8e",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "02_model_01.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/mayya-tl-softy-pebble-f4c97f/02_model_01.jpg",
+     "bytes": 50045,
+     "sha256": "b820ca270ff4c3e812a23124d16a2e9d0e47305dfb7f652eb9640ae744ea2e9a",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "03_model_02.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/mayya-tl-softy-pebble-f4c97f/03_model_02.jpg",
+     "bytes": 57861,
+     "sha256": "00246f4f564e889d489d0f55d02208af98b1f9ec6e919331f7f5cbb546c04091",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "04_model_03.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/mayya-tl-softy-pebble-f4c97f/04_model_03.jpg",
+     "bytes": 55377,
+     "sha256": "4bd7414f081940ff0285f84245d94b8560558016cef519d733467219665f236a",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "05_model_04.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/mayya-tl-softy-pebble-f4c97f/05_model_04.jpg",
+     "bytes": 45242,
+     "sha256": "77e311be9d813c9589c2e52aae7d9ba962b78084844de30023b936fafedfeba4",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "06_model_05.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/mayya-tl-softy-pebble-f4c97f/06_model_05.jpg",
+     "bytes": 43005,
+     "sha256": "43e12084ead2e8daa0d31f99cb9a4cf0cfeae742df0f3142ac33c0fcdf059595",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "07_model_06.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/mayya-tl-softy-pebble-f4c97f/07_model_06.jpg",
+     "bytes": 75086,
+     "sha256": "3e30e33c757cce506086fb0f8b9ff2721be462b55202cc3d97eb1d216baa2d7a",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "08_model_07.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/mayya-tl-softy-pebble-f4c97f/08_model_07.jpg",
+     "bytes": 56253,
+     "sha256": "931668ac78403fa2f98b6c8b2ee86d11614caad91613cfd3cbbb16de70c2c8a4",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "09_model_08.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/mayya-tl-softy-pebble-f4c97f/09_model_08.jpg",
+     "bytes": 56959,
+     "sha256": "fe20bf85ca5a8ea76e7fcef8f2b15ed965bcdedea67c450665a0587410a7160b",
+     "width": 900,
+     "height": 1200
+    }
+   ]
+  },
+  "mayya-tl-softy-sand-f59469": {
+   "count": 9,
+   "files": [
+    {
+     "name": "01_fabric_akcii.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/mayya-tl-softy-sand-f59469/01_fabric_akcii.jpg",
+     "bytes": 98753,
+     "sha256": "a233fd7b3532fa00234c85910b8ed4851f72541e97f3b7f0b58647a7ee23a7fc",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "02_model_01.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/mayya-tl-softy-sand-f59469/02_model_01.jpg",
+     "bytes": 50045,
+     "sha256": "b820ca270ff4c3e812a23124d16a2e9d0e47305dfb7f652eb9640ae744ea2e9a",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "03_model_02.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/mayya-tl-softy-sand-f59469/03_model_02.jpg",
+     "bytes": 57861,
+     "sha256": "00246f4f564e889d489d0f55d02208af98b1f9ec6e919331f7f5cbb546c04091",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "04_model_03.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/mayya-tl-softy-sand-f59469/04_model_03.jpg",
+     "bytes": 55377,
+     "sha256": "4bd7414f081940ff0285f84245d94b8560558016cef519d733467219665f236a",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "05_model_04.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/mayya-tl-softy-sand-f59469/05_model_04.jpg",
+     "bytes": 45242,
+     "sha256": "77e311be9d813c9589c2e52aae7d9ba962b78084844de30023b936fafedfeba4",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "06_model_05.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/mayya-tl-softy-sand-f59469/06_model_05.jpg",
+     "bytes": 43005,
+     "sha256": "43e12084ead2e8daa0d31f99cb9a4cf0cfeae742df0f3142ac33c0fcdf059595",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "07_model_06.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/mayya-tl-softy-sand-f59469/07_model_06.jpg",
+     "bytes": 75086,
+     "sha256": "3e30e33c757cce506086fb0f8b9ff2721be462b55202cc3d97eb1d216baa2d7a",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "08_model_07.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/mayya-tl-softy-sand-f59469/08_model_07.jpg",
+     "bytes": 56253,
+     "sha256": "931668ac78403fa2f98b6c8b2ee86d11614caad91613cfd3cbbb16de70c2c8a4",
+     "width": 900,
+     "height": 1200
+    },
+    {
+     "name": "09_model_08.jpg",
+     "url": "https://bashkatov-hoz.github.io/avito-cdn/photos/mayya-tl-softy-sand-f59469/09_model_08.jpg",
+     "bytes": 56959,
+     "sha256": "fe20bf85ca5a8ea76e7fcef8f2b15ed965bcdedea67c450665a0587410a7160b",
+     "width": 900,
+     "height": 1200
+    }
+   ]
+  }
+ },
+ "totals": {
+  "offers": 30,
+  "files": 309
+ }
+}
